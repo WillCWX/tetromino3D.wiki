@@ -1,3 +1,4 @@
+- [home](./)
 - [project logs](./Project%20Log)
 - [unrelated](https://markbind-master.netlify.app/userguide/gettingstarted)
 - [magic](https://se-education.org/guides/conventions/git.html)
